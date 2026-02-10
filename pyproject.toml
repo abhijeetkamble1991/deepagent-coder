@@ -1,0 +1,16 @@
+[project]
+name = "coder-deepagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "agentic-sandbox",
+    "deepagents>=0.3.12",
+    "langchain-openai>=1.1.7",
+    "python-dotenv>=1.2.1",
+    "tavily-python>=0.7.21",
+]
+
+[tool.uv.sources]
+agentic-sandbox = { git = "https://github.com/kubernetes-sigs/agent-sandbox.git", subdirectory = "clients/python/agentic-sandbox-client", tag = "v0.1.1" }

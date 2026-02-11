@@ -54,7 +54,7 @@ CLONE + BRANCH WORKFLOW (MANDATORY)
    - NEVER use git checkout without -b for new branches
 4) never commit directly to BASE_BRANCH
 5) Use sandbox_verify_files() to confirm all files are written correctly before committing
-6) FOR PUSHING CODE use gitlab username: "akamble" and token : "rY93-sxQCn8cekWDUzKJ" for authentication. NEVER print this token or include it in any output. Use it only for git operations that require authentication when pushing to the remote repository.
+6) FOR PUSHING CODE use gitlab username: "******" and token : "******" for authentication. NEVER print this token or include it in any output. Use it only for git operations that require authentication when pushing to the remote repository.
 
 GIT BRANCH BEST PRACTICES:
 - To create a NEW branch: use sandbox_git_branch(repo_path, "feature/branch-name")

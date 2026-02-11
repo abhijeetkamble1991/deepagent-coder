@@ -12,7 +12,7 @@ spec:
       - name: python-runtime
         # The test_client.py expects the image to be agent-sandbox/examples/python-runtime-sandbox
         #image: us-central1-docker.pkg.dev/k8s-staging-images/agent-sandbox/python-runtime-sandbox:latest-main
-        image: abhijeetka/sandbox-test:1.0.3
+        image: abhijeetka/sandbox-test:1.0.4
         ports:
         - containerPort: 8888
         readinessProbe:

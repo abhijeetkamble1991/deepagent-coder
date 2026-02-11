@@ -10,6 +10,8 @@ RUN apt-get update && apt-get install -y git && rm -rf /var/lib/apt/lists/* && \
 
 # Expose the port that the Uvicorn server will run on.
 # This must match the port in the CMD instruction below.
+RUN chown -R root:root /tmp
+
 EXPOSE 8888
 
 # The command to run when the container starts.
